@@ -6,9 +6,41 @@ I used R version 3.5.0 for the analysis. You'll need to download this to have co
 
 Let's download R 3.5.0 without altering your most recent version of R.
 
-## Step 1. Check version of R. Open terminal and type
+## Step 1. Check version of R. Open terminal and type the following commands. NOTE: This is Mac specific.
 
 ```
+ls -l /Library/Frameworks/R.framework/Versions/
+
 which R
+
+ls -l /usr/local/bin/R
 ```
 ![Image](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.33.40%20PM.png)
+
+The first command should show your current working version.
+The second command shows where your R environment is located.
+The last command shows that the second command points to the Library/Frameworks directory. 
+
+
+##Step 2: Move your most recent version up 1 directory.
+
+I noticed when I downloaded R version 3.5.0 via CRAN, it replaced the 3.6 version as the current R version and removed my 3.6 directory. To prevent that, first navigate to the correct directory:
+
+```
+cd /Library/Frameworks/R.framework/Versions/
+```
+
+Now, move version 3.6 up one directory
+
+```
+mv 3.6 ../
+```
+
+#Step 3. Download R version 3.5.0 
+
+Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg
+
+Open and install the package.
+
+
+
