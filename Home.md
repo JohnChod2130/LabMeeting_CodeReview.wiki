@@ -62,7 +62,34 @@ cd /Library/Frameworks/R.framework/Versions/
 
 **Optional**: Delete R version 3.5 
 
+```
+rm 3.5/
+```
 
+Move your most recent version of R back into your current working directory
+
+```
+mv ../3.6 .
+```
+
+The "Current" file still points to R 3.5. Delete this file. 
+
+```
+rm Current
+```
+
+Make your most recent version of R your Current version
+
+```
+ln -s 3.6/ /Library/Frameworks/R.framework/Versions/Current
+```
+
+Check if it worked
+
+```
+ls -l /Library/Frameworks/R.framework/Versions/
+```
+You should see Current -> 3.6/ 
 
 
 
