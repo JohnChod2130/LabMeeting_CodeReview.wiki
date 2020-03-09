@@ -42,7 +42,7 @@ Copy and paste the following link into your web browser: https://cran.r-project.
 
 Open and install the package.
 
-![Image2]https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.54.11%20PM.png
+![Image2](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.54.11%20PM.png)
 
 You'll notice how R version 3.6 is up one directory and now R version 3.5 is the current working R version. 
 
