@@ -11,4 +11,4 @@ Let's download R 3.5.0 without altering your most recent version of R.
 ```
 which R
 ```
-image: ![https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.33.40%20PM.png]
+![https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.33.40%20PM.png]
