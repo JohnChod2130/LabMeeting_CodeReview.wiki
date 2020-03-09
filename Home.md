@@ -6,7 +6,7 @@ I used R version 3.5.0 for the analysis. You'll need to download this to have co
 
 Let's download R 3.5.0 without altering your most recent version of R.
 
-## Step 1. Check version of R. Open terminal and type the following commands. NOTE: This is Mac specific.
+## Step 1. Check version of R. Open a local terminal and type the following commands. NOTE: This is Mac specific.
 
 ```
 ls -l /Library/Frameworks/R.framework/Versions/
@@ -46,6 +46,24 @@ Open and install the package.
 
 You'll notice how R version 3.6 is located one directory above its original placement and now R version 3.5 is the current working R version. 
 
-## Step 4.
+## Step 4. Download github repository
+
+
+
+
+
+## Step X. Reset your most recent version of R (e.g. 3.6) as your current version. 
+
+Navigate to the directory of interest
+
+```
+cd /Library/Frameworks/R.framework/Versions/
+```
+
+**Optional**: Delete R version 3.5 
+
+
+
+
 
 
