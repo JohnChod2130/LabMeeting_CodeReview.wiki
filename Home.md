@@ -22,7 +22,7 @@ The second command shows where your R environment is located.
 The last command shows that the second command points to the Library/Frameworks directory. 
 
 
-##Step 2: Move your most recent version up 1 directory.
+## Step 2: Move your most recent version up 1 directory.
 
 I noticed when I downloaded R version 3.5.0 via CRAN, it replaced the 3.6 version as the current R version and removed my 3.6 directory. To prevent that, first navigate to the correct directory:
 
@@ -36,7 +36,7 @@ Now, move version 3.6 up one directory
 mv 3.6 ../
 ```
 
-#Step 3. Download R version 3.5.0 
+## Step 3. Download R version 3.5.0 
 
 Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg
 
@@ -44,6 +44,8 @@ Open and install the package.
 
 ![Image2](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.54.11%20PM.png)
 
-You'll notice how R version 3.6 is up one directory and now R version 3.5 is the current working R version. 
+You'll notice how R version 3.6 is located one directory above its original placement and now R version 3.5 is the current working R version. 
+
+## Step 4.
 
 
