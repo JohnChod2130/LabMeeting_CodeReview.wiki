@@ -42,7 +42,36 @@ If you also have a 3.5 version of R, move it up one directory
 mv 3.5 ../
 ```
 
-##~~Step 3. Download R version 3.5.0~~
+##Step 3. Copy my R version 3.5.0 with preinstalled packages
+
+Copy my R version from the ShadeLab HPCC space.
+
+```
+scp user@hpcc.msu.edu:/mnt/research/ShadeLab/3.5 /Library/Frameworks/R.framework/Versions/
+
+```
+
+Navigate to the Version directory
+
+```
+cd /Library/Frameworks/R.framework/Versions/
+```
+
+Remove the "Current" file
+
+```
+rm Current
+```
+
+Make the R 3.5 version you just copied from the HPCC your current R version to use within Rstudio
+
+```
+ln -s 3.5/ /Library/Frameworks/R.framework/Versions/Current
+```
+
+You're now ready to work in Rstudio with this version. 
+
+##~~Alternative Step 3. Download R version 3.5.0 and install packages~~
 
 Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg
 
