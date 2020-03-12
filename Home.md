@@ -44,7 +44,7 @@ mv 3.5 ../
 
 ## Step 3. Copy my R version 3.5.0 with preinstalled packages
 
-Copy my R version from the ShadeLab HPCC space.
+Copy my R version from the ShadeLab HPCC space. On your local system, enter the following:
 
 ```
 scp user@hpcc.msu.edu:/mnt/research/ShadeLab/3.5 /Library/Frameworks/R.framework/Versions/
