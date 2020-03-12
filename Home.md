@@ -69,17 +69,17 @@ Make the R 3.5 version you just copied from the HPCC your current R version to u
 ln -s 3.5/ /Library/Frameworks/R.framework/Versions/Current
 ```
 
-You're now ready to work in Rstudio with this version. 
-
-##~~Alternative Step 3. Download R version 3.5.0 and install packages~~
-
-Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg
-
-Open and install the package.
-
 ![Image2](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-09%20at%203.54.11%20PM.png)
 
 You'll notice how R version 3.6 is located one directory above its original placement and now R version 3.5 is the current working R version. 
+
+You're now ready to work in Rstudio with this version. 
+
+~~Alternative Step 3. Download R version 3.5.0 and install packages~~
+
+~~Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg~~
+
+~~Open and install the package.~~
 
 ## Step 4. Download github repository
 
