@@ -36,7 +36,13 @@ Now, move version 3.6 up one directory
 mv 3.6 ../
 ```
 
-## Step 3. Download R version 3.5.0 
+If you also have a 3.5 version of R, move it up one directory
+
+```
+mv 3.5 ../
+```
+
+~~Step 3. Download R version 3.5.0~~
 
 Copy and paste the following link into your web browser: https://cran.r-project.org/bin/macosx/R-3.5.0.pkg
 
