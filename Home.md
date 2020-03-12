@@ -90,7 +90,7 @@ You're now ready to check the reproducibility of the code
 Open up Rstudio. Make sure the correct R version is loaded
 
 
-
+![Image3](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-11%20at%2010.52.26%20PM.png)
 
 
 
