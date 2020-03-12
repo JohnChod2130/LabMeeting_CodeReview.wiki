@@ -83,6 +83,13 @@ You're now ready to work in Rstudio with this version.
 
 ## Step 4. Download github repository
 
+Navigate to the ShadeLab GitHub repository and clone the "Isolate_ExoMetabolitesDynamicsIn_SP" repository to one of your local directories. 
+
+You're now ready to check the reproducibility of the code
+
+Open up Rstudio. Make sure the correct R version is loaded
+
+
 
 
 
