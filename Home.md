@@ -42,7 +42,7 @@ If you also have a 3.5 version of R, move it up one directory
 mv 3.5 ../
 ```
 
-##Step 3. Copy my R version 3.5.0 with preinstalled packages
+## Step 3. Copy my R version 3.5.0 with preinstalled packages
 
 Copy my R version from the ShadeLab HPCC space.
 
