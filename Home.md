@@ -89,12 +89,34 @@ You're now ready to check the reproducibility of the code
 
 Open up Rstudio. Make sure the correct R version is loaded
 
-
 ![Image3](https://github.com/JohnChod2130/LabMeeting_CodeReview/blob/master/Images/Screen%20Shot%202020-03-11%20at%2010.52.26%20PM.png)
 
+Sweet. 
+
+Set your working directory to the Isolate_ExoMetabolitesDynamicsIn_SP directory
+
+```
+setwd("/path/to/Isolate_ExoMetabolitesDynamicsIn_SP")
+```
+
+## Step 5. Split into groups and code review! 
+
+You'll find Rscripts in 
+.../Isolate_ExoMetabolitesDynamicsIn_SP/MassSpec/Rscripts/
+
+And
+
+...Isolate_ExoMetabolitesDynamicsIn_SP/RNAseq/Rscripts/
+
+Decide between groups who will run the following sets of scripts:
+
+1. ReleasedExometabolites_PolarPos.R
+2. ClassyFire_PolarPos.R & PlottingClassyFireResults.R
+3. diffGeneExpression.R & PCAs.R
+4. lfc_analysis & KeggPathwayAnalysis 
 
 
-## Step X. Reset your most recent version of R (e.g. 3.6) as your current version. 
+## Step 6. Reset your most recent version of R (e.g. 3.6) as your current version. 
 
 Navigate to the directory of interest
 
