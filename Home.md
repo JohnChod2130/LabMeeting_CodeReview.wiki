@@ -24,7 +24,7 @@ The last command shows that the second command points to the Library/Frameworks 
 
 ## Step 2: Move your most recent version up 1 directory.
 
-I noticed when I downloaded R version 3.5.0 via CRAN, it replaced the 3.6 version as the current R version and removed my 3.6 directory. To prevent that, first navigate to the correct directory:
+I noticed when I downloaded R version 3.5.0 via CRAN, it replaced the 3.6 version as the current R version and removed my 3.6 directory. To prevent anything from happening to your R version, first navigate to the correct directory:
 
 ```
 cd /Library/Frameworks/R.framework/Versions/
